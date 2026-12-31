@@ -85,15 +85,15 @@
     },
     {
         "Activo": "BTC-USD",
-        "Fecha": "2026-12-30",
-        "Cierre_USD": 48035.2,
+        "Fecha": "2026-12-31",
+        "Cierre_USD": 50886.95,
         "Fase_Mercado_Macro": "Bajista Dominante",
-        "Fuerza_ADX": 27.28,
-        "RSI_14": 44.2,
-        "SAR_Distancia_%": 9.34,
+        "Fuerza_ADX": 25.8,
+        "RSI_14": 52.86,
+        "SAR_Distancia_%": 13.58,
         "Diagnostico_MACD": "Transici\u00f3n/Ruido",
         "Mandato_OBV": "ALERTA TRAMPA DE TOROS TOMAR GANANCIAS",
-        "Mandato_ADX": "E/S CORTO",
+        "Mandato_ADX": "E/S LARGO",
         "Mandato_SAR": "MANTENER EN LIQUIDEZ",
         "Mandato_Global_Sugerido": "Hold Corto"
     }
